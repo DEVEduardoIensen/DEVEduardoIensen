@@ -10,7 +10,7 @@ Sou estudante ingressando no **5º período de Engenharia de Software** no **Cen
 - Tenho base acadêmica em engenharia de sistemas, modelagem de dados e SQL (PostgreSQL e MySQL).
 - Utilizo fluxo moderno de desenvolvimento assistido por IA aliado a versionamento com Git, validação prática e foco em resolver problemas reais de negócio.
 
----
+
 
 ### Projetos em Destaque
 
@@ -23,7 +23,7 @@ Sou estudante ingressando no **5º período de Engenharia de Software** no **Cen
 | [**FisgaRank**](https://github.com/DEVEduardoIensen/torneio) | Plataforma web PWA para gestão, envio de capturas, arbitragem e ranking de torneios de pesca esportiva. | `Next.js` `PWA` `Supabase` |
 | [**Portal Eldorado**](https://www.eldoradolake.com.br) & [**TR Fishing**](https://github.com/DEVEduardoIensen/tr-fishing) | Sites comerciais responsivos em produção e catálogo interativo de equipamentos de pesca esportiva. | `HTML5` `CSS3` `Deploy` |
 
----
+
 
 ### Base Técnica e Ferramentas
 
@@ -49,13 +49,13 @@ Sou estudante ingressando no **5º período de Engenharia de Software** no **Cen
 ![Vercel](https://img.shields.io/badge/Vercel-18181B?style=flat-square&logo=vercel&logoColor=white)
 ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-18181B?style=flat-square&logo=githubpages&logoColor=white)
 
----
+
 
 ### Formação
 
 - **Bacharelado em Engenharia de Software** — Centro Universitário Campo Real *(5º período · Previsão: 2028)*
 
----
+
 
 ### Contato
 
