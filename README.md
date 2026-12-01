@@ -4,12 +4,11 @@
 
 ### Sobre mim
 
-Sou estudante ingressando no **5º período de Engenharia de Software** no **Centro Universitário Campo Real** (Pinhão - PR). Busco uma oportunidade de **estágio em Desenvolvimento de Software** (Home Office ou presencial) onde eu possa evoluir tecnicamente em equipe e contribuir desde o primeiro dia com entregas práticas.
+Sou estudante ingressando no **5º período de Engenharia de Software** no **Centro Universitário Campo Real**. Busco uma oportunidade de **estágio em Desenvolvimento de Software** (Home Office ou presencial) onde eu possa evoluir tecnicamente em equipe e contribuir desde o primeiro dia com entregas práticas.
 
 - Construo e mantenho sistemas reais em produção no dia a dia comercial (web, desktop e nuvem).
 - Tenho base acadêmica em engenharia de sistemas, modelagem de dados e SQL (PostgreSQL e MySQL).
 - Utilizo fluxo moderno de desenvolvimento assistido por IA aliado a versionamento com Git, validação prática e foco em resolver problemas reais de negócio.
-
 
 
 ### Projetos em Destaque
@@ -18,11 +17,10 @@ Sou estudante ingressando no **5º período de Engenharia de Software** no **Cen
 | :--- | :--- | :--- |
 | [**Sistema de Gestão — Eldorado Pesca**](https://github.com/DEVEduardoIensen/gestao) | Sistema em uso diário para gestão de rifas, agenda de reservas, controle de boletos com validação FEBRABAN e folha de ponto. | `Web PWA` `Electron` `Supabase` `PostgreSQL` |
 | **Kordix — Copiloto de Áudio Ao Vivo** *(privado)* | Software modular voltado a operadores voluntários de som ao vivo, com arquitetura em camadas e suíte automatizada de qualidade. | `Python` `pytest` `mypy` `ruff` |
-| [**Data Warehouse — Campo Real Energia**](https://github.com/DEVEduardoIensen/prof_thais) | Projeto prático de Engenharia de Dados com modelagem *Star Schema*, staging, validação de qualidade e views analíticas para BI. | `SQL` `Python` `Star Schema` `BI` |
+| [**Data Warehouse — Campo Real Energia**](https://github.com/DEVEduardoIensen/prof_thais) | Projeto prático de Engenharia de Dados com modelagem *Star Schema*, staging, validação de qualidade e views analíticas. | `SQL` `Python` `Star Schema` `Data Warehouse` |
 | [**API REST de Produtos**](https://github.com/DEVEduardoIensen/api) | API RESTful acadêmica com CRUD de produtos, rotas padronizadas, templates Blade e autenticação com Laravel Sanctum. | `PHP` `Laravel` `MySQL` `REST` |
 | [**FisgaRank**](https://github.com/DEVEduardoIensen/torneio) | Plataforma web PWA para gestão, envio de capturas, arbitragem e ranking de torneios de pesca esportiva. | `Next.js` `PWA` `Supabase` |
 | [**Portal Eldorado**](https://www.eldoradolake.com.br) & [**TR Fishing**](https://github.com/DEVEduardoIensen/tr-fishing) | Sites comerciais responsivos em produção e catálogo interativo de equipamentos de pesca esportiva. | `HTML5` `CSS3` `Deploy` |
-
 
 
 ### Base Técnica e Ferramentas
@@ -50,11 +48,9 @@ Sou estudante ingressando no **5º período de Engenharia de Software** no **Cen
 ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-18181B?style=flat-square&logo=githubpages&logoColor=white)
 
 
-
 ### Formação
 
 - **Bacharelado em Engenharia de Software** — Centro Universitário Campo Real *(5º período · Previsão: 2028)*
-
 
 
 ### Contato
