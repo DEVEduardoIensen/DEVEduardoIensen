@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Eduardo Iensen Prestes — Engenharia de Software" width="100%" />
+  <img src="./assets/header.svg" alt="Eduardo Iensen Prestes — Engenharia de Software" width="100%" />
 </p>
 
 ### Sobre mim
